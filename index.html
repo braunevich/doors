@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дмитро — Майстер дверей та вікон у Дніпрі | 20 років досвіду</title>
+    <meta name="description" content="Професійне встановлення та ремонт дверей і вікон у Дніпрі. 20+ років досвіду. Телефонуйте!">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(15, 30, 60, 0.80), rgba(15, 30, 60, 0.80)),
+                        url('https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1469');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-hover { transition: transform 0.2s, box-shadow 0.2s; }
+        .card-hover:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.09); }
+        .pulse-btn { animation: pulse 2.5s infinite; }
+        @keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(37,99,235,0.35);} 70%{box-shadow:0 0 0 10px rgba(37,99,235,0);} }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header -->
+    <header class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-door-open text-white text-xs"></i>
+                </div>
+                <div class="text-base font-bold text-slate-800">
+                    Дмитро <span class="text-blue-600">Майстер</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-5 font-semibold text-sm text-slate-600">
+                <a href="#services" class="hover:text-blue-600 transition">Послуги</a>
+                <a href="#advantages" class="hover:text-blue-600 transition">Переваги</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Контакти</a>
+            </div>
+            <a href="tel:+380677197498" class="bg-blue-600 text-white px-4 py-2 rounded-full font-bold text-sm hover:bg-blue-700 transition flex items-center gap-2 pulse-btn">
+                <i class="fas fa-phone-alt text-xs"></i> Зателефонувати
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-bg min-h-screen flex items-center pt-16">
+        <div class="container mx-auto px-4 py-16 text-center">
+            <span class="bg-blue-600/20 text-blue-300 border border-blue-400/30 px-3 py-1 rounded-full text-xs font-bold uppercase mb-5 inline-block tracking-widest">
+                📍 Дніпро та область
+            </span>
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-5 text-white">
+                Встановлення та ремонт<br>
+                <span class="text-blue-400">дверей і вікон</span>
+            </h1>
+            <p class="text-base text-slate-300 mb-8 max-w-lg mx-auto leading-relaxed">
+                Понад 20 років досвіду. Якісно, акуратно, з гарантією.
+            </p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="tel:+380677197498" class="bg-blue-600 text-white px-7 py-3 rounded-xl font-bold hover:bg-blue-700 transition shadow-lg flex items-center gap-2">
+                    <i class="fas fa-phone-alt text-sm"></i> Зателефонувати
+                </a>
+                <a href="viber://chat?number=%2B380677197498" class="bg-purple-600 text-white px-5 py-3 rounded-xl font-bold hover:bg-purple-700 transition flex items-center gap-2">
+                    <i class="fab fa-viber"></i> Viber
+                </a>
+                <a href="https://t.me/+380677197498" class="bg-sky-500 text-white px-5 py-3 rounded-xl font-bold hover:bg-sky-600 transition flex items-center gap-2">
+                    <i class="fab fa-telegram-plane"></i> Telegram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="bg-blue-600 py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-3 gap-4 text-white text-center">
+                <div class="py-2">
+                    <div class="text-3xl font-bold mb-1">20+</div>
+                    <div class="text-blue-200 text-xs font-semibold uppercase tracking-wide">Років досвіду</div>
+                </div>
+                <div class="py-2">
+                    <div class="text-3xl font-bold mb-1">100%</div>
+                    <div class="text-blue-200 text-xs font-semibold uppercase tracking-wide">Гарантія на роботу</div>
+                </div>
+                <div class="py-2">
+                    <div class="text-3xl font-bold mb-1">0 грн</div>
+                    <div class="text-blue-200 text-xs font-semibold uppercase tracking-wide">Консультація</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-14 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-10">
+                <span class="text-blue-600 font-bold uppercase text-xs tracking-widest">Що я роблю</span>
+                <h2 class="text-2xl font-bold mt-2">Послуги майстра</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-5">
+                <div class="p-6 border border-slate-100 rounded-xl card-hover bg-slate-50 group">
+                    <div class="w-11 h-11 bg-blue-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-door-open text-lg text-blue-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-base font-bold mb-2">Вхідні двері</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Виготовлення та монтаж металевих дверей за індивідуальними розмірами. Висока безпека та теплоізоляція.</p>
+                </div>
+                <div class="p-6 border border-slate-100 rounded-xl card-hover bg-slate-50 group">
+                    <div class="w-11 h-11 bg-blue-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-tools text-lg text-blue-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-base font-bold mb-2">Міжкімнатні двері</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Встановлення будь-якої складності, заміна петель, врізання замків та підрізання полотна.</p>
+                </div>
+                <div class="p-6 border border-slate-100 rounded-xl card-hover bg-slate-50 group">
+                    <div class="w-11 h-11 bg-blue-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-window-maximize text-lg text-blue-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-base font-bold mb-2">Вікна</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Регулювання пластикових вікон, заміна ущільнювача, ремонт фурнітури та усунення протягів.</p>
+                </div>
+                <div class="p-6 border border-slate-100 rounded-xl card-hover bg-slate-50 group">
+                    <div class="w-11 h-11 bg-blue-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-ruler-combined text-lg text-blue-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-base font-bold mb-2">Замір та консультація</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Виїзд на замір та підбір оптимального рішення для вашого приміщення і бюджету.</p>
+                </div>
+                <div class="p-6 border border-slate-100 rounded-xl card-hover bg-slate-50 group">
+                    <div class="w-11 h-11 bg-blue-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-lock text-lg text-blue-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-base font-bold mb-2">Замки та фурнітура</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Врізка та заміна замків, ремонт ручок, петель та фурнітури дверей і вікон.</p>
+                </div>
+                <div class="p-6 border border-slate-100 rounded-xl card-hover bg-slate-50 group">
+                    <div class="w-11 h-11 bg-blue-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-blue-600 transition">
+                        <i class="fas fa-hard-hat text-lg text-blue-600 group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-base font-bold mb-2">Відкоси та оздоблення</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Монтаж відкосів після встановлення. Акуратна обробка та прибирання після роботи.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section id="advantages" class="py-14 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-10">
+                <span class="text-blue-600 font-bold uppercase text-xs tracking-widest">Чому я?</span>
+                <h2 class="text-2xl font-bold mt-2">Мої переваги</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+                <div class="flex items-start gap-3 bg-white p-5 rounded-xl shadow-sm card-hover">
+                    <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <i class="fas fa-check text-green-600 text-xs"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm mb-1">20+ років досвіду</div>
+                        <div class="text-slate-500 text-xs leading-relaxed">Розбираюся в усіх типах дверей та вікон — від бюджетних до преміум</div>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 bg-white p-5 rounded-xl shadow-sm card-hover">
+                    <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <i class="fas fa-check text-green-600 text-xs"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm mb-1">Гарантія на роботу</div>
+                        <div class="text-slate-500 text-xs leading-relaxed">Якщо щось не так після монтажу — приїду і виправлю безкоштовно</div>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 bg-white p-5 rounded-xl shadow-sm card-hover">
+                    <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <i class="fas fa-check text-green-600 text-xs"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm mb-1">Чисто і акуратно</div>
+                        <div class="text-slate-500 text-xs leading-relaxed">Прибираю за собою після роботи — квартира залишиться в порядку</div>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 bg-white p-5 rounded-xl shadow-sm card-hover">
+                    <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <i class="fas fa-check text-green-600 text-xs"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm mb-1">Чесні ціни</div>
+                        <div class="text-slate-500 text-xs leading-relaxed">Ціна озвучується до початку роботи. Ніяких прихованих доплат</div>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 bg-white p-5 rounded-xl shadow-sm card-hover">
+                    <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <i class="fas fa-check text-green-600 text-xs"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm mb-1">Пунктуальність</div>
+                        <div class="text-slate-500 text-xs leading-relaxed">Приїжджаю точно у домовлений час — поважаю ваш час</div>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 bg-white p-5 rounded-xl shadow-sm card-hover">
+                    <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <i class="fas fa-check text-green-600 text-xs"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-sm mb-1">Індивідуальний підхід</div>
+                        <div class="text-slate-500 text-xs leading-relaxed">Підберу найкраще рішення під ваші потреби та бюджет</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-slate-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mx-auto mb-5">
+                <i class="fas fa-door-open text-lg"></i>
+            </div>
+            <h2 class="text-xl font-bold mb-1">Дмитро — майстер дверей та вікон</h2>
+            <p class="text-slate-400 mb-7 text-sm">Працюю по всьому місту Дніпро та прилеглих районах</p>
+            <div class="flex flex-col items-center space-y-4 mb-8">
+                <a href="tel:+380677197498" class="text-xl font-bold hover:text-blue-400 transition">+38 (067) 719-74-98</a>
+                <div class="flex gap-4">
+                    <a href="https://t.me/+380677197498" class="text-2xl hover:text-sky-400 transition"><i class="fab fa-telegram"></i></a>
+                    <a href="viber://chat?number=%2B380677197498" class="text-2xl hover:text-purple-400 transition"><i class="fab fa-viber"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-6 text-slate-500 text-xs">
+                &copy; 2026 Дмитро — Майстер дверей та вікон · Дніпро
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating call button (mobile) -->
+    <a href="tel:+380677197498" class="md:hidden fixed bottom-6 right-6 bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-2xl z-50 pulse-btn">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+</body>
+</html>
